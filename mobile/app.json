@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Enterprise Chat",
+    "slug": "enterprise-chat",
+    "scheme": "enterprisechat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.enterprise.chat"
+    },
+    "android": {
+      "package": "com.enterprise.chat",
+      "adaptiveIcon": {
+        "backgroundColor": "#111827"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications"
+    ]
+  }
+}
